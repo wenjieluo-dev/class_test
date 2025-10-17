@@ -1,0 +1,14 @@
+---
+title: "coding_exercise"
+output: html_document
+---
+
+```{r}
+source("setup.R")
+```
+
+load
+```{r}
+data("knz_bison")
+```
+
